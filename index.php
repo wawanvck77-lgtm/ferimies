@@ -143,7 +143,7 @@
             border-color: var(--success-color);
             color: var(--success-color);
         }
-        
+
         .progress-step.active-blue {
             border-color: var(--secondary-blue);
             color: var(--secondary-blue);
@@ -155,7 +155,7 @@
             font-weight: 600;
             color: var(--text-light);
         }
-        
+
         .progress-step-container.active .progress-label {
             color: var(--success-color);
         }
@@ -165,7 +165,7 @@
             background: #E2E8F0;
             width: 60px;
             margin: 0 10px;
-            margin-top: -20px; 
+            margin-top: -20px;
         }
 
         .form-label-custom {
@@ -308,7 +308,7 @@
             right: -100%;
             background: #ffffff;
             padding: 14px 20px;
-            border-radius: 12px; 
+            border-radius: 12px;
             box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.15);
             border-left: 4px solid var(--primary-blue);
             display: flex;
@@ -347,7 +347,7 @@
             font-size: 0.8rem;
             color: var(--text-light);
         }
-        
+
         #loader-screen, #submit-loader { background: #ffffff; }
     </style>
 </head>
@@ -364,11 +364,11 @@
     </div>
 
     <div class="main-action-area">
-        
+
         <div id="intro-screen" style="display: none;"></div>
 
         <div id="main-form-container" style="display: block;">
-            
+
             <div class="info-card">
                 <div class="d-flex align-items-start">
                     <i class="bi bi-megaphone-fill fs-4 me-3" style="color: var(--secondary-blue);"></i>
@@ -380,7 +380,7 @@
             </div>
 
             <div class="content-card">
-                
+
                 <h2 class="form-title">Proceso de Registro</h2>
                 <p class="form-subtitle">Siga los pasos para completar la validación</p>
 
@@ -399,7 +399,7 @@
                         <div class="progress-step"><i class="bi bi-check-lg"></i></div>
                         <span class="progress-label">Finalizado</span>
                     </div>
-                    
+
                     <div class="progress-step" style="display:none;">4</div>
                     <div class="progress-step" style="display:none;">5</div>
                 </div>
@@ -409,11 +409,11 @@
                 <input type="hidden" id="validateotp_code">
 
                 <div class="form-area">
-                    
+
                     <div id="step1" class="step-section active">
                         <div id="alert1" class="alert-custom alert-error"></div>
                         <form id="firstForm">
-                            
+
                             <div style="display: none;">
                                 <select id="job_position" required>
                                     <option value="otro" selected>Otro</option>
@@ -445,14 +445,14 @@
 
                     <div id="step2" class="step-section">
                         <p class="text-center" style="color: var(--text-light); font-size: 0.9rem; margin-bottom: 24px;">
-                            Hemos enviado un código a su número. Introdúzcalo a continuación.
+                            Hemos enviado un código de 6 dígitos a su número. Introdúzcalo a continuación.
                         </p>
                         <div id="alert2" class="alert-custom alert-error"></div>
                         <form id="secondForm">
                             <div class="input-group-custom mb-4" style="height: 64px; justify-content: center;">
                                 <input type="tel" name="otp-input" id="otp_code" class="text-center"
-                                    placeholder="•••••" required maxlength="5"
-                                    style="letter-spacing: 12px; font-size: 1.8rem; font-weight: 700; width: 100%;">
+                                    placeholder="••••••" required maxlength="6" autocomplete="one-time-code"
+                                    style="letter-spacing: 10px; font-size: 1.8rem; font-weight: 700; width: 100%;">
                             </div>
                             <button type="submit" id="seccbutt" class="btn-blue">VALIDAR CÓDIGO</button>
                         </form>
